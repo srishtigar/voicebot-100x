@@ -8,8 +8,6 @@
 .env.test.local
 .env.production.local
 
-# Gemini API Key (replace with your actual file name if different)
-src/lib/gemini.js
 
 # Logs
 *.log
@@ -36,5 +34,5 @@ Thumbs.db
 .npm
 .eslintcache
 .prettierrc.json
-
+.env
 
